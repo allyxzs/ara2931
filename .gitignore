@@ -1,0 +1,29 @@
+# ARA 2931 — Organizer · Rest
+# Local-first: no build output, no dependencies to vendor.
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests use only the standard library)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local data and exports — zone notes belong in the browser, never in git
+*.local.json
+exports/
+backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
